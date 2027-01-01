@@ -1,0 +1,113 @@
+{
+  "city": "Follower City",
+  "grid": {
+    "width": 8,
+    "height": 8
+  },
+  "houses": [
+    {
+      "id": "starter-01",
+      "owner": "Follower City",
+      "name": "Welcome House",
+      "plot": {
+        "x": 0,
+        "y": 0
+      },
+      "wall": "#f6c177",
+      "roof": "#c8553d",
+      "floors": 2,
+      "garden": "tree"
+    },
+    {
+      "id": "starter-02",
+      "owner": "Follower City",
+      "name": "Mint Cottage",
+      "plot": {
+        "x": 1,
+        "y": 0
+      },
+      "wall": "#a8d5ba",
+      "roof": "#588157",
+      "floors": 1,
+      "garden": "flowers"
+    },
+    {
+      "id": "starter-03",
+      "owner": "Follower City",
+      "name": "Sky Villa",
+      "plot": {
+        "x": 2,
+        "y": 0
+      },
+      "wall": "#a2d2ff",
+      "roof": "#4361ee",
+      "floors": 3,
+      "garden": "tree"
+    },
+    {
+      "id": "starter-04",
+      "owner": "Follower City",
+      "name": "Rose Cottage",
+      "plot": {
+        "x": 3,
+        "y": 0
+      },
+      "wall": "#ffc8dd",
+      "roof": "#b56576",
+      "floors": 2,
+      "garden": "flowers"
+    },
+    {
+      "id": "starter-05",
+      "owner": "Follower City",
+      "name": "Sunny House",
+      "plot": {
+        "x": 0,
+        "y": 1
+      },
+      "wall": "#ffe5a0",
+      "roof": "#e07a5f",
+      "floors": 2,
+      "garden": "tree"
+    },
+    {
+      "id": "starter-06",
+      "owner": "Follower City",
+      "name": "Lavender House",
+      "plot": {
+        "x": 1,
+        "y": 1
+      },
+      "wall": "#cdb4db",
+      "roof": "#6d597a",
+      "floors": 2,
+      "garden": "flowers"
+    },
+    {
+      "id": "starter-07",
+      "owner": "Follower City",
+      "name": "Coral House",
+      "plot": {
+        "x": 2,
+        "y": 1
+      },
+      "wall": "#ffb4a2",
+      "roof": "#9d0208",
+      "floors": 1,
+      "garden": "tree"
+    },
+    {
+      "id": "starter-08",
+      "owner": "Follower City",
+      "name": "Cream House",
+      "plot": {
+        "x": 3,
+        "y": 1
+      },
+      "wall": "#fefae0",
+      "roof": "#bc6c25",
+      "floors": 2,
+      "garden": "flowers"
+    }
+  ]
+}
