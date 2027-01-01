@@ -5,6 +5,10 @@ const TILE_W = 96, TILE_H = 48, ORIGIN_X = 480, ORIGIN_Y = 90;
 let houses = [], grid = { width: 8, height: 8 }, evening = false, query = "";
 let hitBoxes = [];
 
+function escapeHtml(s) {
+  return String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+}
+
 function shade(hex, f) {
   const n = parseInt(hex.slice(1), 16);
   const r = Math.min(255, Math.round(((n >> 16) & 255) * f));
@@ -70,7 +74,7 @@ canvas.addEventListener("click", (e) => {
   if (hit) {
     const h = hit.house;
     document.getElementById("info").innerHTML =
-      `<h2>${h.name}</h2><p>Home of <strong>${h.owner}</strong> - plot (${h.plot.x}, ${h.plot.y}), ${h.floors} floor(s), garden: ${h.garden}.</p>`;
+      `<h2>${escapeHtml(h.name)}</h2><p>Home of <strong>${escapeHtml(h.owner)}</strong> - plot (${h.plot.x}, ${h.plot.y}), ${h.floors} floor(s), garden: ${escapeHtml(h.garden)}.</p>`;
   }
 });
 document.getElementById("theme").addEventListener("click", (e) => {
