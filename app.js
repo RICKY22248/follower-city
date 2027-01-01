@@ -77,8 +77,14 @@ canvas.addEventListener("click", (e) => {
       `<h2>${escapeHtml(h.name)}</h2><p>Home of <strong>${escapeHtml(h.owner)}</strong> - plot (${h.plot.x}, ${h.plot.y}), ${h.floors} floor(s), garden: ${escapeHtml(h.garden)}.</p>`;
   }
 });
+if (localStorage.getItem("follower-city-evening") === "1") {
+  evening = true;
+  document.body.classList.add("evening");
+  document.getElementById("theme").textContent = "Daytime";
+}
 document.getElementById("theme").addEventListener("click", (e) => {
   evening = !evening;
+  localStorage.setItem("follower-city-evening", evening ? "1" : "0");
   document.body.classList.toggle("evening", evening);
   e.target.textContent = evening ? "Daytime" : "Evening";
   draw();
