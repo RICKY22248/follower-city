@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Follower City - One House for Every Contributor</title>
+<meta name="description" content="An open-source isometric city where every house belongs to a contributor. Add yours with a pull request.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+  <h1>Follower City</h1>
+  <p>One house for every contributor. <span id="count"></span></p>
+  <div class="toolbar">
+    <input id="search" type="search" placeholder="Search a house or owner..." aria-label="Search houses">
+    <button id="theme" type="button">Evening</button>
+  </div>
+</header>
+<main>
+  <canvas id="city" width="960" height="640" aria-label="Isometric view of Follower City"></canvas>
+  <aside id="info" aria-live="polite">
+    <h2>Welcome to Follower City</h2>
+    <p>Click any house to see who lives there. Empty plots are waiting for
+    new residents - add yours with a pull request on GitHub.</p>
+  </aside>
+  <section id="designer">
+    <h2>Design your house</h2>
+    <p>Preview your house, then copy the JSON snippet into
+    <code>data/houses.json</code> in your pull request.</p>
+    <label>Your name <input id="d-owner" maxlength="40" placeholder="Your Name"></label>
+    <label>House name <input id="d-name" maxlength="40" placeholder="Sunset Cottage"></label>
+    <label>Plot X <input id="d-x" type="number" min="0" max="7" value="4"></label>
+    <label>Plot Y <input id="d-y" type="number" min="0" max="7" value="2"></label>
+    <label>Wall colour <input id="d-wall" type="color" value="#f6c177"></label>
+    <label>Roof colour <input id="d-roof" type="color" value="#c8553d"></label>
+    <label>Floors
+      <select id="d-floors"><option>1</option><option selected>2</option><option>3</option></select>
+    </label>
+    <label>Garden
+      <select id="d-garden"><option>tree</option><option>flowers</option><option>none</option></select>
+    </label>
+    <textarea id="d-json" rows="12" readonly aria-label="Generated house JSON"></textarea>
+    <button id="d-copy" type="button">Copy JSON snippet</button>
+  </section>
+</main>
+<footer>
+  <p>Built in the open. Every house was added by a contributor through a pull request.</p>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>
